@@ -11,8 +11,6 @@ import servicePressureWashingImage from "../services/Pressure Washing Miniature.
 import serviceFlooringImage from "../services/Flooring Miniature.png";
 import serviceRemodelingImage from "../bathroom.png";
 import serviceExteriorHeroImage from "../hero-images/exterior.png";
-import serviceSidingImage from "../sidings.png";
-import serviceGuttersImage from "../glutters.png";
 import serviceFencingImage from "../fencing.png";
 import recentLivingRoomImage from "../hero-images/recent-projects/livingroom.png";
 import recentKitchenImage from "../hero-images/recent-projects/kitchen.png";
@@ -55,7 +53,7 @@ export const metadata: Metadata = {
 
 const featuredServices = [
   {
-    title: "Interior, Exterior, Walls, Frames, Trim, Doors, Windows, Kitchens, Bathrooms, Bedrooms — you name it.",
+    title: "Interior, Exterior, Walls, Kitchens, Bathrooms, Bedrooms — you name it.",
     description:
       "Transform your interior spaces with professional painting services focused on clean finishes, careful preparation, custom colors, and attention to detail.",
     badge: "Residential & Commercial",
@@ -95,26 +93,6 @@ const featuredServices = [
     alt: "Bathroom and kitchen remodeling",
   },
   {
-    title: "Siding",
-    description:
-      "Quality siding installation services that improve protection, insulation, durability, and curb appeal while complementing your property's style.",
-    badge: "Residential & Commercial",
-    cta: "Explore Siding",
-    href: "/gallery#all",
-    image: serviceSidingImage,
-    alt: "Siding",
-  },
-  {
-    title: "Gutters",
-    description:
-      "Professional gutter installation, cleaning, and maintenance services designed to help protect your property from water damage.",
-    badge: "Residential",
-    cta: "Explore Gutters",
-    href: "/contact",
-    image: serviceGuttersImage,
-    alt: "Gutters",
-  },
-  {
     title: "Fencing",
     description:
       "Professional deck and fence installation services designed to create functional outdoor spaces with quality materials, lasting durability, and craftsmanship that enhances your property.",
@@ -127,12 +105,10 @@ const featuredServices = [
 ];
 
 const blueTitles = [
-  "Interior, Exterior, Walls, Frames, Trim, Doors, Windows, Kitchens, Bathrooms, Bedrooms — you name it.",
+  "Interior, Exterior, Walls, Kitchens, Bathrooms, Bedrooms — you name it.",
   "Pressure Washing",
   "Flooring",
   "Bathroom & Kitchen Remodeling",
-  "Siding",
-  "Gutters",
   "Fencing",
 ];
 
